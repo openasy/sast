@@ -162,6 +162,22 @@
     "waitingForTheFirstScan": "Warten auf den ersten Scan"
   },
   "settingsPage": {
+    "account": {
+      "title": "Konto",
+      "description": "Ihr Profil, Passwort, die Zwei-Faktor-Anmeldung und wo Sie angemeldet sind."
+    },
+    "members": {
+      "title": "Mitglieder",
+      "description": "Wer sich mit welcher Rolle anmelden kann. Betrachter sehen alles. Außerdem gilt: Bearbeiter bewerten Befunde; Admins ändern Richtlinien und löschen Repositories und verwalten Mitglieder und Tokens."
+    },
+    "signin": {
+      "title": "Anmeldung",
+      "description": "Identitätsanbieter, mit denen man sich anmelden kann, etwa OpenAsy Identity, Keycloak oder Microsoft Entra ID, und welche ihrer Gruppen welche Rolle geben."
+    },
+    "tokens": {
+      "title": "API-Tokens",
+      "description": "Für Skripte und andere Produkte. Jedes Token hat eine Rolle und ein Ablaufdatum; das Geheimnis wird einmal angezeigt."
+    },
     "adminsOnly": "Nur für Admins",
     "askAnAdminOfThis": "Bitten Sie einen Admin dieses SAST um Zugriff.",
     "signOut": "Abmelden"
