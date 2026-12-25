@@ -1,6 +1,7 @@
 import { mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { DatabaseSync } from "node:sqlite";
+import { backupBeforeUpgrade } from "@openasy/auth";
 
 // Forward-only migrations (ADR 0010): append new entries, never edit or remove old ones.
 export const MIGRATIONS = [
@@ -172,6 +173,7 @@ export function openDb(path: string): DatabaseSync {
   db.exec("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;");
   db.exec("CREATE TABLE IF NOT EXISTS schema_migrations (version INTEGER PRIMARY KEY, applied_at TEXT NOT NULL)");
   const row = db.prepare("SELECT COALESCE(MAX(version), 0) AS v FROM schema_migrations").get() as { v: number };
+  if (row.v > 0 && row.v < MIGRATIONS.length) backupBeforeUpgrade(db);
   for (let v = row.v; v < MIGRATIONS.length; v++) {
     db.exec("BEGIN");
     try {

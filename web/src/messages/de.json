@@ -174,6 +174,14 @@
       "title": "Anmeldung",
       "description": "Identitätsanbieter, mit denen man sich anmelden kann, etwa OpenAsy Identity, Keycloak oder Microsoft Entra ID, und welche ihrer Gruppen welche Rolle geben."
     },
+    "audit-log": {
+      "title": "Audit-Protokoll",
+      "description": "Wer was getan hat und was abgelehnt wurde."
+    },
+    "backups": {
+      "title": "Sicherungen",
+      "description": "Kopien der Datenbank dieses Produkts und wie man eine wiederherstellt."
+    },
     "tokens": {
       "title": "API-Tokens",
       "description": "Für Skripte und andere Produkte. Jedes Token hat eine Rolle und ein Ablaufdatum; das Geheimnis wird einmal angezeigt."
@@ -189,6 +197,8 @@
     "members": "Mitglieder",
     "signIn": "Anmeldung",
     "apiTokens": "API-Tokens",
+    "auditLog": "Audit-Protokoll",
+    "backups": "Sicherungen",
     "account": "Konto",
     "github": "GitHub und GitLab",
     "rules": "Regeln",

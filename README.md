@@ -126,6 +126,8 @@ backups.
 | `PORT` | `8080` | HTTP port |
 | `SAST_PUBLIC_URL` | `http://localhost:8080` | The address people open, with `https://` behind your TLS proxy |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher. Give every product the same value |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `SAST_INGEST_TOKEN` | | Lets CI send scans and nothing else. An API token with the editor role works too |
 | `SAST_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `SAST_DB` | `/data/sast.db` | SQLite file (WAL), on the `/data` volume |
